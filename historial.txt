@@ -1,0 +1,4 @@
+Se ha creado un nuevo usuario  en la fecha de 2026-04-15 08:37:30.491470
+Se ha creado una nueva categoria  en la fecha de 2026-04-16 08:25:01.479579
+Se ha actualizado una categoria  en la fecha de 2026-04-16 08:25:06.598837
+Se ha creado una nueva categoria  en la fecha de 2026-04-16 08:26:59.931484
